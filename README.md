@@ -2,7 +2,6 @@
 
 An end-to-end NLP system for customer support: it **classifies** an incoming ticket into one of 77 banking intents (fine-tuned DistilBERT), **retrieves** the most relevant help articles (sentence embeddings + FAISS), and **drafts a grounded reply** with an LLM that is instructed to answer only from the retrieved context. Low-confidence or unanswerable tickets are flagged for a human.
 
-**Live demo:** _add your Hugging Face Space link_ | **Model:** _add your Hub link_
 
 ```
 ticket ─► DistilBERT classifier ─► category + confidence ──┐
@@ -37,7 +36,6 @@ python app/demo.py                                    # 6. Gradio demo
 python scripts/latency_test.py http://localhost:8000  # 7. p50/p95
 pytest                                                # 8. tests
 ```
-If `ANTHROPIC_API_KEY` is not set the app still works: it returns the top retrieved article instead of an LLM-written reply.
 
 ## API
 `POST /analyze` `{"text": "My card hasn't arrived"}`
