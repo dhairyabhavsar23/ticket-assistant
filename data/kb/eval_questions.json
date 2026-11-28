@@ -1,0 +1,122 @@
+[
+  {
+    "question": "My new card still hasn't shown up, how long should I wait?",
+    "article_id": 1
+  },
+  {
+    "question": "How do I turn on the card I just received?",
+    "article_id": 2
+  },
+  {
+    "question": "I forgot my PIN number, can I see it again?",
+    "article_id": 3
+  },
+  {
+    "question": "I think someone stole my wallet with my card in it",
+    "article_id": 4
+  },
+  {
+    "question": "Why did the shop say my payment was declined?",
+    "article_id": 5
+  },
+  {
+    "question": "Is there a charge for taking cash out of an ATM?",
+    "article_id": 6
+  },
+  {
+    "question": "What exchange rate do you use when I pay abroad?",
+    "article_id": 7
+  },
+  {
+    "question": "How can I put money into my account from another bank?",
+    "article_id": 8
+  },
+  {
+    "question": "Can I add funds using my debit card?",
+    "article_id": 9
+  },
+  {
+    "question": "I topped up but the money is still pending",
+    "article_id": 10
+  },
+  {
+    "question": "I sent money to my friend abroad and it hasn't reached them",
+    "article_id": 11
+  },
+  {
+    "question": "How much do you charge for international transfers?",
+    "article_id": 12
+  },
+  {
+    "question": "What does it mean when a transaction says pending?",
+    "article_id": 13
+  },
+  {
+    "question": "There's a payment on my statement I never made",
+    "article_id": 14
+  },
+  {
+    "question": "The merchant said they refunded me but I can't see it",
+    "article_id": 15
+  },
+  {
+    "question": "I moved house, how do I change my address?",
+    "article_id": 16
+  },
+  {
+    "question": "What documents do I need to prove who I am?",
+    "article_id": 17
+  },
+  {
+    "question": "I want to shut down my account",
+    "article_id": 18
+  },
+  {
+    "question": "I can't remember the code to open the app",
+    "article_id": 19
+  },
+  {
+    "question": "Tap to pay isn't working on my card",
+    "article_id": 20
+  },
+  {
+    "question": "How do I add my card to my iPhone wallet?",
+    "article_id": 21
+  },
+  {
+    "question": "The cash machine swallowed my card",
+    "article_id": 22
+  },
+  {
+    "question": "How do I raise my daily spending limit?",
+    "article_id": 23
+  },
+  {
+    "question": "Can I get a physical card instead of just the app card?",
+    "article_id": 24
+  },
+  {
+    "question": "Can I make a disposable card number for online shopping?",
+    "article_id": 25
+  },
+  {
+    "question": "I was charged in the wrong currency and the rate looks off",
+    "article_id": 26
+  },
+  {
+    "question": "How do I cancel a subscription that's taken by direct debit?",
+    "article_id": 27
+  },
+  {
+    "question": "What details do I give my employer so I get paid?",
+    "article_id": 28
+  },
+  {
+    "question": "Am I old enough to open an account? I'm 17",
+    "article_id": 29
+  },
+  {
+    "question": "I sent a transfer by mistake, can I stop it?",
+    "article_id": 30
+  }
+]

@@ -1,0 +1,9 @@
+.git
+venv
+.venv
+models
+checkpoints
+results
+notebooks
+__pycache__
+.env

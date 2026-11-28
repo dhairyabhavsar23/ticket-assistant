@@ -1,0 +1,11 @@
+# Serving / inference
+torch>=2.2
+transformers>=4.46
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+anthropic>=0.40
+gradio>=4.30
+numpy

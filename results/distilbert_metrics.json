@@ -1,0 +1,5 @@
+{
+  "model": "distilbert-base-uncased",
+  "accuracy": 0.9195,
+  "macro_f1": 0.9197
+}

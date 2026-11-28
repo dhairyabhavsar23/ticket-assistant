@@ -1,0 +1,8 @@
+-r requirements.txt
+datasets
+scikit-learn
+pandas
+matplotlib
+httpx
+pytest
+python-dotenv
